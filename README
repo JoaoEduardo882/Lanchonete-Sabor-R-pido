@@ -1,0 +1,85 @@
+
+---
+
+# 🍔 Sistema de Registro de Pedidos – Lanchonete Sabor Rápido
+
+## 📌 Visão Geral
+
+A lanchonete **Sabor Rápido** enfrenta dificuldades com o registro manual de pedidos, o que resulta em erros na cobrança, retrabalho e demora no atendimento aos clientes. Para resolver esse problema, será desenvolvido um **sistema simples e eficiente de registro de pedidos**, utilizando conceitos de **Engenharia de Requisitos** aplicados ao **modelo RAD (Rapid Application Development)**.
+
+## ❗ Problema
+
+Atualmente, o processo manual de anotação de pedidos gera:
+
+* Erros frequentes no cálculo do valor total;
+* Lentidão no atendimento;
+* Dificuldade no controle dos pedidos realizados;
+* Insatisfação dos clientes.
+
+## 🎯 Objetivo
+
+Desenvolver um sistema que:
+
+* Agilize o registro de pedidos;
+* Automatize o cálculo do valor total;
+* Reduza erros humanos;
+* Melhore a eficiência do atendimento;
+* Atenda às reais necessidades do dono da lanchonete.
+
+## 🛠 Metodologia Utilizada
+
+O desenvolvimento seguirá o **modelo RAD (Rapid Application Development)**, que prioriza rapidez, interação constante com o cliente e prototipação contínua.
+
+### Etapas do RAD aplicadas ao projeto:
+
+1. **Levantamento de Requisitos**
+2. **Modelagem e Prototipação**
+3. **Construção**
+4. **Validação com o Cliente**
+
+## 📋 Engenharia de Requisitos
+
+A Engenharia de Requisitos será aplicada para garantir que o sistema esteja alinhado às necessidades do cliente.
+
+### 🔎 Elicitação de Requisitos
+
+A elicitação será realizada por meio de uma **oficina JAD (Joint Application Development)**, envolvendo:
+
+* Dono da lanchonete;
+* Desenvolvedores;
+* Analistas de sistemas.
+
+### ⚖️ Análise e Resolução de Conflitos
+
+Os requisitos levantados serão analisados para:
+
+* Identificar inconsistências;
+* Resolver conflitos de interesses;
+* Garantir viabilidade técnica.
+
+### ⭐ Priorização de Requisitos
+
+As funcionalidades serão priorizadas com foco nas necessidades essenciais, como:
+
+* Registro rápido de pedidos;
+* Cálculo automático do valor total;
+* Interface simples e intuitiva.
+
+## 🧩 Prototipação
+
+Com os requisitos definidos e priorizados, será criado um **protótipo funcional**, permitindo:
+
+* Validação rápida com o cliente;
+* Ajustes contínuos;
+* Desenvolvimento ágil e eficiente.
+
+## 🚀 Resultado Esperado
+
+Ao final do processo, espera-se entregar um sistema:
+
+* Simples;
+* Funcional;
+* Alinhado às necessidades da lanchonete Sabor Rápido;
+* Capaz de melhorar significativamente o atendimento e a organização dos pedidos.
+
+---
